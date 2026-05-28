@@ -100,7 +100,7 @@ while (!done) {
   const chunkValue = decoder.decode(value);
   aiMessage += chunkValue;
   
-  await new Promise((resolve) => setTimeout(resolve, 20));
+  await new Promise((resolve) => setTimeout(resolve, 50));
 
   useChatStore.setState((state) => {
     const updatedChats = state.chats.map((chat) => {
